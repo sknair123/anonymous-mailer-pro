@@ -425,6 +425,12 @@ For issues or questions, check:
 
 ---
 
+## 🌐 Related Services
+
+- **[Temp Inbox — Free Temporary Email Service](https://temp-inbox.org)** - Generate temporary email addresses for testing and verification
+
+---
+
 **Version:** 1.0  
-**Last Updated:** December 2025  
+**Last Updated:** January 2026  
 **Platform:** Ubuntu 24.04 LTS
